@@ -1,0 +1,145 @@
+:root {
+    --bg-card: #fff;
+    --bg-page: #f7f8fa;
+    --text-main: #333;
+    --text-second: #6c757d;
+    --border: #e9ecef;
+    --primary: #246ebc;
+    --hover-primary: #0056b3;
+    --radius: 10px;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+body {
+    background: var(--bg-page);
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    margin: 0;
+    color: var(--text-main);
+}
+
+.profile-up {
+    max-width: 720px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.user-card {
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    padding: 35px 25px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    margin-bottom: 30px;
+    transition: transform 0.3s;
+}
+
+.user-card:hover {
+    transform: translateY(-3px);
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.username {
+    font-size: 22px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.bio {
+    color: var(--text-second);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.counts {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.counts .num {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.counts .txt {
+    font-size: 13px;
+    color: var(--text-second);
+}
+
+
+/* 下方内容区 */
+.content-area {
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    padding: 28px 25px;
+    box-shadow: var(--shadow);
+}
+
+.sub-nav {
+    display: flex;
+    gap: 25px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+    justify-content: center;
+}
+
+.sub-nav a {
+    padding-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-second);
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.sub-nav a.active,
+.sub-nav a:hover {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* 文章列表 */
+.article-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.article-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+    transition: background 0.2s;
+}
+
+.article-list li:hover {
+    background: #f5f8ff;
+    border-radius: var(--radius);
+}
+
+.article-list .title {
+    font-size: 16px;
+    color: var(--text-main);
+    transition: color 0.3s;
+}
+
+.article-list .title:hover {
+    color: var(--primary);
+}
+
+.article-list time {
+    font-size: 13px;
+    color: var(--text-second);
+    white-space: nowrap;
+}
+

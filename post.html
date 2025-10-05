@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>发布博客 - iBlog</title>
+    <link rel="stylesheet" href="style/post.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <h1>iBlog</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="#">新闻</a></li>
+                    <li><a href="#">博问</a></li>
+                    <li><a href="#">专区</a></li>
+                    <li><a href="#">知识库</a></li>
+                </ul>
+            </nav>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="搜索文章..." />
+                <img src="assets/search.png" alt="搜索" class="search-icon" id="searchBtn">
+              </div>
+            <div class="user-actions" id="userBar">
+
+                <a href="login.html" class="btn-login">登录</a>
+                <a href="register.html" class="btn-register">注册</a>
+
+                <div id="userInfo" style="display:none;" class="user-info">
+                    <span id="userName">[用户]</span>
+                    <button id="logoutBtn" class="btn-outline">退出</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="editor-wrap">
+        <h2>发布新博客</h2>
+        <form>
+            <div class="form-group">
+                <label>文章标题</label>
+                <input id="title" type="text" placeholder="给文章起个标题" required>
+            </div>
+            <div class="form-group">
+                <label>正文</label>
+                <textarea id="content" placeholder="请输入内容" required></textarea>
+            </div>
+            <div class="form-group">
+                <label>标签（用空格分隔）</label>
+                <input id="tags" type="text" placeholder="例如 Java SpringBoot">
+            </div>
+            <button type="submit" class="btn-submit">发 布 博 客</button>
+        </form>
+    </main>
+    <script src="js/utils.js"></script>
+    <script src="js/post.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
